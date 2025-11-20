@@ -6,13 +6,13 @@ export class Key {
   @PrimaryGeneratedColumn()
   id: number;
 
-  @Column()
+  @Column('text')
   value: string;
 
-  @Column()
+  @Column('int')
   req_left: number;
 
-  @Column()
+  @Column('boolean')
   isActive: boolean;
 
   @CreateDateColumn()
